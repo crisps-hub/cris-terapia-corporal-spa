@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#687153">
+  <meta name="description" content="Cris Terapia Corporal & Spa — massagem terapêutica, relaxante, Deep Tissue, ventosaterapia e bem-estar. Atendimento personalizado.">
+  <title>Cris Terapia Corporal & Spa | Massage & Wellness</title>
+  <style>
+    :root{--olive:#687153;--olive-dark:#424a37;--sage:#a5a88e;--beige:#e7dccb;--cream:#f8f5ef;--ink:#37372f;--gold:#b69a69}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,'Times New Roman',serif}
+    body,button{font-family:Georgia,'Times New Roman',serif}a{color:inherit}.sans{font-family:Arial,Helvetica,sans-serif}
+    .top{position:absolute;z-index:5;top:0;left:0;width:100%;display:flex;align-items:center;justify-content:space-between;padding:22px 6%;color:#fff}
+    .brand{font-size:20px;letter-spacing:.19em;text-transform:uppercase;line-height:1.35}.brand small{display:block;font:10px Arial;letter-spacing:.35em;margin-top:5px}
+    .lang{border:1px solid #ffffff99;background:#ffffff18;color:#fff;border-radius:30px;padding:9px 14px;cursor:pointer;font:12px Arial;letter-spacing:.12em}
+    .hero{min-height:760px;height:94vh;max-height:980px;position:relative;display:grid;place-items:center;text-align:center;color:#fff;background:linear-gradient(90deg,#24271f99,#24271f45),url('images/room-wide.jpg') center/cover}
+    .hero:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#24271f55,transparent 55%)}
+    .hero-content{position:relative;z-index:1;max-width:800px;padding:100px 24px 40px}
+    .eyebrow{font:11px Arial,sans-serif;letter-spacing:.32em;text-transform:uppercase}
+    h1{font-size:clamp(48px,8vw,88px);font-weight:400;line-height:1.02;margin:26px 0}
+    h1 em{font-weight:400;color:#e9ddc9}
+    .hero p{font:16px/1.8 Arial,sans-serif;letter-spacing:.04em;max-width:570px;margin:0 auto 34px;color:#f4eee5}
+    .btn{display:inline-block;text-decoration:none;background:var(--cream);color:var(--olive-dark);padding:17px 28px;font:11px Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;border:1px solid var(--cream);transition:.25s}
+    .btn:hover{background:var(--olive);color:white;border-color:var(--olive)}
+    .btn.outline{background:transparent;color:inherit;border-color:currentColor;margin-left:8px}
+    section{padding:100px 7%}.section-kicker{text-transform:uppercase;letter-spacing:.28em;font:10px Arial;color:var(--olive);text-align:center}
+    h2{font-size:clamp(36px,5vw,58px);font-weight:400;line-height:1.12;text-align:center;margin:18px 0 24px;color:var(--olive-dark)}
+    .intro{font:15px/1.9 Arial,sans-serif;max-width:720px;margin:0 auto;text-align:center;color:#69685d}
+    .about{display:grid;grid-template-columns:1fr 1fr;gap:8%;align-items:center;background:#eee7dc}
+    .about img{width:100%;height:600px;object-fit:cover;object-position:center 30%}
+    .about .copy h2{text-align:left}.about .copy .section-kicker{text-align:left}
+    .copy p{font:15px/1.95 Arial,sans-serif;color:#666458}
+    .signature{font-style:italic;font-size:26px;color:var(--olive);margin-top:25px}
+    .services{background:var(--cream)}
+    .service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:55px}
+    .service{background:#fff;border:1px solid #e9e1d5;padding:30px 26px;min-height:210px}
+    .service .num{font:11px Arial;color:var(--gold);letter-spacing:.2em}
+    .service h3{font-size:25px;font-weight:400;color:var(--olive-dark);margin:18px 0 12px}
+    .service p{font:13px/1.75 Arial;color:#777468;margin:0}
+    .gallery{background:#e8dfd2}
+    .gallery-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;grid-template-rows:230px 230px;gap:14px;margin-top:45px}
+    .gallery-grid img{width:100%;height:100%;object-fit:cover}
+    .gallery-grid img:first-child{grid-row:span 2}
+    .experience{background:var(--olive-dark);color:#f8f5ef;text-align:center}
+    .experience h2{color:#f8f5ef}.experience .section-kicker{color:#d4c39f}
+    .experience .intro{color:#e0ded4}
+    .years{font-size:clamp(58px,9vw,94px);color:#d6c39c;margin:15px 0 0}
+    .contact{text-align:center;background:#f8f5ef}
+    .contact .btn{background:var(--olive);color:#fff;border-color:var(--olive);margin-top:30px}
+    .contact .btn:hover{background:var(--olive-dark)}
+    footer{background:#e7dccb;padding:30px 7%;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font:11px Arial;color:#666458;letter-spacing:.08em}
+    .whatsapp-float{position:fixed;z-index:8;right:20px;bottom:20px;background:#536c4b;color:white;text-decoration:none;padding:15px 19px;border-radius:40px;font:12px Arial;box-shadow:0 5px 20px #0003}
+    @media(max-width:760px){.hero{min-height:700px;height:90vh}.top{padding:18px 5%}.brand{font-size:15px}.about{grid-template-columns:1fr;gap:35px}.about img{height:440px;order:2}.about .copy h2,.about .copy .section-kicker{text-align:center}.service-grid{grid-template-columns:1fr 1fr}.gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:190px 190px 190px}.gallery-grid img:first-child{grid-row:auto;grid-column:span 2}section{padding:75px 6%}.btn.outline{margin:10px 0 0}}
+    @media(max-width:440px){.service-grid{grid-template-columns:1fr}.gallery-grid{grid-template-rows:160px 160px 160px}.eyebrow{letter-spacing:.2em}.hero p{font-size:14px}}
+  </style>
+</head>
+<body>
+<header class="top">
+  <div class="brand">Cris Terapia Corporal & Spa<small>Massage Therapy · Wellness</small></div>
+  <button class="lang" id="langBtn" aria-label="Change language">ENGLISH</button>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-content">
+      <div class="eyebrow" data-pt="MASSAGEM · BEM-ESTAR · CUIDADO PERSONALIZADO" data-en="MASSAGE · WELLNESS · PERSONALIZED CARE">MASSAGEM · BEM-ESTAR · CUIDADO PERSONALIZADO</div>
+      <h1 data-pt="Seu momento de <em>bem-estar</em> começa aqui." data-en="Your moment of <em>wellness</em> begins here.">Seu momento de <em>bem-estar</em> começa aqui.</h1>
+      <p data-pt="Técnicas personalizadas de massagem e cuidado corporal para ajudar você a relaxar, aliviar tensões e reconectar-se com seu bem-estar." data-en="Personalized massage and bodywork to help you relax, ease muscle tension, and reconnect with your well-being.">Técnicas personalizadas de massagem e cuidado corporal para ajudar você a relaxar, aliviar tensões e reconectar-se com seu bem-estar.</p>
+      <a class="btn wa-link" href="#" data-pt="Agendar pelo WhatsApp" data-en="Book on WhatsApp">Agendar pelo WhatsApp</a>
+      <a class="btn outline" href="#services" data-pt="Conheça os serviços" data-en="Explore services">Conheça os serviços</a>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <img src="images/portrait.jpg" alt="Cris, profissional de massagem e bem-estar">
+    <div class="copy">
+      <div class="section-kicker" data-pt="Prazer, sou a Cris" data-en="A little about me">Prazer, sou a Cris</div>
+      <h2 data-pt="Cuidado com conhecimento e acolhimento." data-en="Care guided by knowledge and compassion.">Cuidado com conhecimento e acolhimento.</h2>
+      <p data-pt="Sou Cris, profissional com formação em Fisioterapia e Massoterapia no Brasil e 10 anos de experiência na área de cuidados corporais e bem-estar. Meu trabalho combina conhecimento técnico, experiência e atenção individual para oferecer uma experiência acolhedora e personalizada." data-en="I'm Cris, trained in Physical Therapy and Massage Therapy in Brazil, with 10 years of experience in body care and wellness. My approach combines professional knowledge, hands-on experience, and individual attention to create a thoughtful, personalized experience.">Sou Cris, profissional com formação em Fisioterapia e Massoterapia no Brasil e 10 anos de experiência na área de cuidados corporais e bem-estar. Meu trabalho combina conhecimento técnico, experiência e atenção individual para oferecer uma experiência acolhedora e personalizada.</p>
+      <p data-pt="Cada sessão é pensada de acordo com as necessidades e objetivos de cada pessoa, em um ambiente preparado para proporcionar tranquilidade e conforto." data-en="Each session is tailored to your needs and goals, in a calming space designed for comfort and relaxation.">Cada sessão é pensada de acordo com as necessidades e objetivos de cada pessoa, em um ambiente preparado para proporcionar tranquilidade e conforto.</p>
+      <div class="signature">Cris</div>
+    </div>
+  </section>
+
+  <section class="services" id="services">
+    <div class="section-kicker" data-pt="Cuidado feito para você" data-en="Care designed around you">Cuidado feito para você</div>
+    <h2 data-pt="Serviços & tratamentos" data-en="Services & treatments">Serviços & tratamentos</h2>
+    <p class="intro" data-pt="Escolha a experiência que combina com o que seu corpo precisa. Entre em contato para saber sobre duração, disponibilidade e valores." data-en="Choose the experience that fits what your body needs. Contact me for session length, availability, and pricing.">Escolha a experiência que combina com o que seu corpo precisa. Entre em contato para saber sobre duração, disponibilidade e valores.</p>
+    <div class="service-grid">
+      <article class="service"><div class="num">01</div><h3 data-pt="Massagem relaxante" data-en="Relaxation Massage">Massagem relaxante</h3><p data-pt="Movimentos suaves para promover relaxamento e uma pausa na rotina." data-en="Gentle techniques to encourage relaxation and a restorative pause.">Movimentos suaves para promover relaxamento e uma pausa na rotina.</p></article>
+      <article class="service"><div class="num">02</div><h3 data-pt="Massagem terapêutica" data-en="Therapeutic Massage">Massagem terapêutica</h3><p data-pt="Abordagem personalizada para trabalhar áreas de tensão e desconforto muscular." data-en="A personalized approach focused on areas of muscle tension and discomfort.">Abordagem personalizada para trabalhar áreas de tensão e desconforto muscular.</p></article>
+      <article class="service"><div class="num">03</div><h3>Deep Tissue</h3><p data-pt="Técnicas de pressão mais profunda, ajustadas à sua tolerância e necessidade." data-en="Deeper pressure techniques adjusted to your comfort and needs.">Técnicas de pressão mais profunda, ajustadas à sua tolerância e necessidade.</p></article>
+      <article class="service"><div class="num">04</div><h3 data-pt="Ventosaterapia" data-en="Cupping Therapy">Ventosaterapia</h3><p data-pt="Técnica com ventosas incluída quando apropriada, após avaliação e conversa sobre seus objetivos." data-en="Cupping techniques when appropriate, following a discussion of your goals and suitability.">Técnica com ventosas incluída quando apropriada, após avaliação e conversa sobre seus objetivos.</p></article>
+      <article class="service"><div class="num">05</div><h3 data-pt="Drenagem linfática" data-en="Lymphatic Drainage">Drenagem linfática</h3><p data-pt="Técnica manual suave, com indicação e objetivos definidos individualmente." data-en="A gentle manual technique, with suitability and goals discussed individually.">Técnica manual suave, com indicação e objetivos definidos individualmente.</p></article>
+      <article class="service"><div class="num">06</div><h3 data-pt="Liberação miofascial" data-en="Myofascial Release">Liberação miofascial</h3><p data-pt="Técnicas manuais direcionadas à mobilidade e ao conforto dos tecidos." data-en="Hands-on techniques focused on tissue mobility and comfort.">Técnicas manuais direcionadas à mobilidade e ao conforto dos tecidos.</p></article>
+    </div>
+  </section>
+
+  <section class="gallery">
+    <div class="section-kicker" data-pt="Um espaço para desacelerar" data-en="A space to slow down">Um espaço para desacelerar</div>
+    <h2 data-pt="Sua experiência de cuidado" data-en="Your wellness experience">Sua experiência de cuidado</h2>
+    <div class="gallery-grid">
+      <img src="images/room-wide.jpg" alt="Vista do espaço de atendimento">
+      <img src="images/room-detail.jpg" alt="Detalhes acolhedores do ambiente">
+      <img src="images/cupping.jpg" alt="Ventosaterapia">
+      <img src="images/hot-stones.jpg" alt="Pedras quentes usadas em tratamento">
+      <img src="images/massage-session.jpg" alt="Sessão de cuidado corporal">
+    </div>
+  </section>
+
+  <section class="experience">
+    <div class="section-kicker" data-pt="Experiência e dedicação" data-en="Experience and dedication">Experiência e dedicação</div>
+    <div class="years">10</div>
+    <h2 data-pt="anos de experiência" data-en="years of experience">anos de experiência</h2>
+    <p class="intro" data-pt="Uma trajetória construída com dedicação ao cuidado corporal, à escuta e ao bem-estar de cada cliente." data-en="A professional journey built on dedication to body care, attentive listening, and each client's well-being.">Uma trajetória construída com dedicação ao cuidado corporal, à escuta e ao bem-estar de cada cliente.</p>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="section-kicker" data-pt="Vamos cuidar de você?" data-en="Ready to make time for yourself?">Vamos cuidar de você?</div>
+    <h2 data-pt="Agende seu momento." data-en="Book your moment.">Agende seu momento.</h2>
+    <p class="intro" data-pt="Entre em contato pelo WhatsApp para tirar dúvidas, consultar disponibilidade e agendar seu atendimento." data-en="Message me on WhatsApp with questions, to check availability, or to book your session.">Entre em contato pelo WhatsApp para tirar dúvidas, consultar disponibilidade e agendar seu atendimento.</p>
+    <a class="btn wa-link" href="#" data-pt="Conversar pelo WhatsApp" data-en="Chat on WhatsApp">Conversar pelo WhatsApp</a>
+  </section>
+</main>
+<footer>
+  <div>CRIS TERAPIA CORPORAL & SPA</div>
+  <div>© <span id="year"></span> · <span data-pt="Todos os direitos reservados" data-en="All rights reserved">Todos os direitos reservados</span></div>
+  <div>Massage Therapy · Wellness</div>
+</footer>
+<a class="whatsapp-float wa-link" href="#" aria-label="WhatsApp">WhatsApp ↗</a>
+<script>
+  const phone = "18572875557";
+  let lang = "pt";
+  const message = {
+    pt: "Olá, Cris! Conheci seu trabalho pelo site e gostaria de saber mais sobre os tratamentos e agendar uma sessão.",
+    en: "Hello, Cris! I found your website and would like to learn more about your treatments and book a session."
+  };
+  function setLanguage(next) {
+    lang = next;
+    document.documentElement.lang = next === "pt" ? "pt-BR" : "en";
+    document.querySelectorAll("[data-pt][data-en]").forEach(el => { el.innerHTML = el.dataset[next]; });
+    document.getElementById("langBtn").textContent = next === "pt" ? "ENGLISH" : "PORTUGUÊS";
+    document.querySelectorAll(".wa-link").forEach(a => {
+      a.href = "https://wa.me/" + phone + "?text=" + encodeURIComponent(message[next]);
+      a.target = "_blank"; a.rel = "noopener";
+    });
+  }
+  document.getElementById("langBtn").addEventListener("click", () => setLanguage(lang === "pt" ? "en" : "pt"));
+  document.getElementById("year").textContent = new Date().getFullYear();
+  setLanguage("pt");
+</script>
+</body>
+</html>
